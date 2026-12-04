@@ -9,7 +9,7 @@
 # Every base image is pinned by tag and by the digest of its multi-platform index. To move to
 # a newer one, change the tag and the digest together (docs/docker.md, "Updating the pins").
 
-FROM rust:1.99.1-trixie@sha256:8a4e90c7946b74626488b1446f712c0fe0ed1a596cbd3d871684bc9c5433ae07 AS build
+FROM rust:1.100.0-trixie@sha256:e84068000361bf3d4a5ba2b7647f62893528b1eb9f847d7a23b493f5ce8ea254 AS build
 
 # Set by BuildKit to the platform being built: amd64 or arm64.
 ARG TARGETARCH
